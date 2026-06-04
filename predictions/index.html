@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Make Predictions · WC2026 Pool</title>
+    <meta name="description" content="Rank every World Cup 2026 group and pick the knockout winners. Your picks save automatically in your browser." />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <script defer src="/assets/js/data.js"></script>
+    <script defer src="/assets/js/main.js"></script>
+    <script defer src="/assets/js/predictions.js"></script>
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main>
+      <div class="container">
+        <h1>Make your predictions</h1>
+        <p class="muted">
+          Picks save automatically in this browser as you go. When you're finished,
+          <strong>export</strong> them and send the file to the organiser.
+        </p>
+
+        <div id="draw-banner"></div>
+
+        <section class="card">
+          <h2>Your details</h2>
+          <div class="grid cols-2">
+            <div class="field">
+              <label for="playerName">Name</label>
+              <input id="playerName" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" />
+            </div>
+            <div class="field">
+              <label for="playerEmail">Email <span class="muted">(optional)</span></label>
+              <input id="playerEmail" type="email" autocomplete="email" placeholder="alex@company.com" />
+            </div>
+          </div>
+        </section>
+
+        <h2 class="section-title">Group stage — rank all 12 groups</h2>
+        <p class="muted">
+          Give each team a finishing position (1st–4th). The top two in every group
+          advance automatically, plus the eight best third-placed teams.
+          A red border means you've used a position twice.
+        </p>
+        <div id="groups"></div>
+
+        <h2 class="section-title">Knockout stage</h2>
+        <section class="card">
+          <div class="grid cols-2">
+            <div class="field">
+              <label for="champion">🏆 Champion</label>
+              <select id="champion"></select>
+            </div>
+            <div class="field">
+              <label for="runnerUp">🥈 Runner-up (loses the final)</label>
+              <select id="runnerUp"></select>
+            </div>
+            <div class="field">
+              <label for="third">🥉 Third place</label>
+              <select id="third"></select>
+            </div>
+          </div>
+          <h3>Beaten semi-finalists &amp; the rest of the last four</h3>
+          <p class="muted">Pick the four teams you expect to reach the semi-finals.</p>
+          <div class="grid cols-2">
+            <div class="field"><label for="sf1">Semi-finalist 1</label><select id="sf1"></select></div>
+            <div class="field"><label for="sf2">Semi-finalist 2</label><select id="sf2"></select></div>
+            <div class="field"><label for="sf3">Semi-finalist 3</label><select id="sf3"></select></div>
+            <div class="field"><label for="sf4">Semi-finalist 4</label><select id="sf4"></select></div>
+          </div>
+        </section>
+
+        <h2 class="section-title">Bonus &amp; tiebreaker</h2>
+        <section class="card">
+          <div class="grid cols-2">
+            <div class="field">
+              <label for="goldenBoot">👟 Golden Boot — top scorer's team</label>
+              <select id="goldenBoot"></select>
+            </div>
+            <div class="field">
+              <label for="totalGoals">Total goals in the tournament <span class="muted">(tiebreaker)</span></label>
+              <input id="totalGoals" type="number" min="0" max="400" placeholder="e.g. 175" />
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div class="savebar">
+        <div class="container">
+          <span id="save-status" class="save-status">No picks saved yet.</span>
+          <span class="btn-row" style="margin: 0;">
+            <button id="export-btn" class="btn">Export predictions</button>
+            <label class="btn secondary" for="import-input" style="cursor:pointer;">Import
+              <input id="import-input" type="file" accept="application/json" class="visually-hidden" />
+            </label>
+            <button id="clear-btn" class="btn secondary">Clear</button>
+          </span>
+        </div>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
+  </body>
+</html>
