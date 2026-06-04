@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Scoring · WC2026 Pool</title>
+    <meta name="description" content="How points are awarded in the World Cup 2026 company prediction pool — group rankings, knockout picks, bonus and tiebreakers." />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <script defer src="/assets/js/data.js"></script>
+    <script defer src="/assets/js/main.js"></script>
+  </head>
+  <body>
+    <div id="site-header"></div>
+
+    <main>
+      <div class="container">
+        <h1>How scoring works</h1>
+        <p class="muted">
+          Points are awarded after the tournament against the real results.
+          The highest total wins the pool; ties are broken by the total-goals prediction.
+        </p>
+
+        <h2 class="section-title">1 · Group stage</h2>
+        <section class="card">
+          <p>For each of the 12 groups you rank all four teams. Points per group:</p>
+          <table>
+            <thead><tr><th>Outcome</th><th>Points</th></tr></thead>
+            <tbody>
+              <tr><td>Correct group winner (1st)</td><td class="pts">3</td></tr>
+              <tr><td>Correct runner-up (2nd)</td><td class="pts">2</td></tr>
+              <tr><td>Each team correctly placed in the top two (any order)</td><td class="pts">1</td></tr>
+              <tr><td>Exact ranking of all four teams (bonus)</td><td class="pts">+3</td></tr>
+            </tbody>
+          </table>
+          <p class="muted">Maximum per group: 3 + 2 + 2 + 3 = <strong>10 points</strong> · 12 groups = up to 120.</p>
+        </section>
+
+        <h2 class="section-title">2 · Knockout stage</h2>
+        <section class="card">
+          <table>
+            <thead><tr><th>Pick</th><th>Points</th></tr></thead>
+            <tbody>
+              <tr><td>Each correct semi-finalist (last four)</td><td class="pts">5</td></tr>
+              <tr><td>Correct third place</td><td class="pts">8</td></tr>
+              <tr><td>Correct runner-up (reaches the final)</td><td class="pts">12</td></tr>
+              <tr><td>Correct champion 🏆</td><td class="pts">25</td></tr>
+            </tbody>
+          </table>
+          <p class="muted">
+            A semi-finalist pick scores even if that team doesn't go further, so a
+            correct champion typically also earns the semi-finalist and finalist points.
+          </p>
+        </section>
+
+        <h2 class="section-title">3 · Bonus</h2>
+        <section class="card">
+          <table>
+            <thead><tr><th>Pick</th><th>Points</th></tr></thead>
+            <tbody>
+              <tr><td>Golden Boot — top scorer's team</td><td class="pts">10</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <h2 class="section-title">4 · Tiebreaker</h2>
+        <section class="card">
+          <p>
+            If two or more players finish level on points, the winner is whoever's
+            <strong>total goals in the tournament</strong> prediction is closest to the
+            real figure. If still tied, the pot is shared.
+          </p>
+        </section>
+
+        <h2 class="section-title">Worked example</h2>
+        <section class="card">
+          <p>
+            You rank Group F as Brazil 1st, Netherlands 2nd, Japan 3rd, South Africa 4th.
+            Real result: Netherlands 1st, Brazil 2nd, Japan 3rd, South Africa 4th.
+          </p>
+          <ul>
+            <li>Winner wrong (Brazil ≠ Netherlands): 0</li>
+            <li>Runner-up wrong (Netherlands ≠ Brazil): 0</li>
+            <li>Both Brazil &amp; Netherlands correctly in the top two: +1 +1 = 2</li>
+            <li>Exact-four bonus not earned: 0</li>
+          </ul>
+          <p class="pts">Group F total: 2 points.</p>
+        </section>
+
+        <p class="muted" style="margin-top:2rem;">
+          The point values above are the proposed default. The organiser can tune them
+          before the pool opens — they're defined in one place in the
+          <a href="/about/">project docs</a>.
+        </p>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
+  </body>
+</html>

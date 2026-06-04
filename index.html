@@ -1,17 +1,64 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <title>Home</title>
-    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/css/styles.css">
+    <title>WC2026 Company Prediction Pool</title>
+    <meta name="description" content="Make your predictions for the FIFA World Cup 2026 company pool — rank every group, pick the knockout winners, and compete with colleagues." />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <script defer src="/assets/js/data.js"></script>
     <script defer src="/assets/js/main.js"></script>
   </head>
   <body>
-    <h1>It works 🎉</h1>
-    <p>This site is deployed using Cloudflare Pages.</p>
-    <p><a href="/about/">About</a></p>
+    <div id="site-header"></div>
+
+    <main>
+      <div class="container">
+        <section class="hero">
+          <h1>⚽ World Cup 2026 Prediction Pool</h1>
+          <p>
+            48 teams. 12 groups. 104 matches across the USA, Canada and Mexico.
+            Pit your football brain against your colleagues — predict the groups,
+            the knockout rounds and the champion.
+          </p>
+          <div class="btn-row">
+            <a class="btn" href="/predictions/">Make your predictions</a>
+            <a class="btn secondary" href="/scoring/">How scoring works</a>
+          </div>
+        </section>
+
+        <div id="draw-banner"></div>
+
+        <section class="grid cols-3" style="margin-top: 1rem;">
+          <div class="card">
+            <h3>1 · Rank the groups</h3>
+            <p class="muted">Order all four teams in each of the 12 groups from 1st to 4th.</p>
+          </div>
+          <div class="card">
+            <h3>2 · Call the knockouts</h3>
+            <p class="muted">Pick your semi-finalists, the two finalists and the champion.</p>
+          </div>
+          <div class="card">
+            <h3>3 · Bonus &amp; tiebreaker</h3>
+            <p class="muted">Name the Golden Boot winner and predict the total goals tiebreaker.</p>
+          </div>
+        </section>
+
+        <section class="card" style="margin-top: 2rem;">
+          <h2>How it works</h2>
+          <p>
+            This is a static site — your picks are saved in your browser as you go.
+            When you're done, export your predictions as a file and send them to the
+            pool organiser. See the <a href="/scoring/">scoring page</a> for exactly how
+            points are awarded, and <a href="/about/">About</a> for the rules and data sources.
+          </p>
+          <p class="muted">Tournament runs 11 June – 19 July 2026.</p>
+        </section>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
   </body>
 </html>

@@ -1,15 +1,94 @@
 <!doctype html>
-<html>
+<html lang="en">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
-    <title>About</title>
-    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="/assets/css/styles.css">
+    <title>About · WC2026 Pool</title>
+    <meta name="description" content="About the World Cup 2026 company prediction pool — what it is, how predictions are collected, data sources and the technology behind it." />
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/assets/css/styles.css" />
+    <script defer src="/assets/js/data.js"></script>
+    <script defer src="/assets/js/main.js"></script>
   </head>
   <body>
-    <h1>About</h1>
-    <p><a href="/">Back home</a></p>
+    <div id="site-header"></div>
+
+    <main>
+      <div class="container">
+        <h1>About this pool</h1>
+
+        <div id="draw-banner"></div>
+
+        <section class="card">
+          <h2>What it is</h2>
+          <p>
+            A friendly prediction competition for the <strong>FIFA World Cup 2026</strong>,
+            run inside the company. Everyone fills in their predictions before the tournament
+            kicks off on 11 June 2026, points are tallied against the real results, and the
+            colleague with the highest score wins bragging rights (and whatever prize the
+            organiser puts up).
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>How predictions are collected</h2>
+          <p>
+            Head to the <a href="/predictions/">predictions page</a> and:
+          </p>
+          <ol>
+            <li>Add your name (and optionally email).</li>
+            <li>Rank all four teams in each of the 12 groups.</li>
+            <li>Pick your four semi-finalists, the two finalists and the champion.</li>
+            <li>Choose a Golden Boot team and a total-goals tiebreaker.</li>
+            <li><strong>Export</strong> your picks and send the file to the organiser.</li>
+          </ol>
+          <p class="muted">
+            Your answers are saved in your browser (localStorage) as you go, so you can
+            come back and finish later on the same device. Nothing is sent anywhere until
+            you export and submit the file yourself.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>The tournament format</h2>
+          <ul>
+            <li>48 teams in 12 groups of four (Groups A–L).</li>
+            <li>Top two of each group plus the eight best third-placed teams reach the Round of 32.</li>
+            <li>Knockouts: Round of 32 → Round of 16 → Quarter-finals → Semi-finals → Final.</li>
+            <li>104 matches across 16 venues in the USA, Canada and Mexico.</li>
+            <li>11 June – 19 July 2026.</li>
+          </ul>
+          <p>See the full <a href="/fixtures/">fixtures &amp; venues</a> and the <a href="/scoring/">scoring rules</a>.</p>
+        </section>
+
+        <section class="card">
+          <h2>Data &amp; sources</h2>
+          <p>
+            The tournament format, venues and key dates follow the official FIFA World Cup
+            2026 plan (publicly published by FIFA). The specific group assignments in this
+            build are a <strong>provisional placeholder</strong> so the site is fully usable;
+            they should be replaced with the official FIFA draw before the pool opens.
+          </p>
+          <p class="muted">
+            To update: edit <code>assets/js/data.js</code> — set each group's
+            <code>teams</code> to the drawn order and flip <code>DRAW_CONFIRMED</code> to
+            <code>true</code> to hide the provisional banner.
+          </p>
+        </section>
+
+        <section class="card">
+          <h2>Technology</h2>
+          <p>
+            Plain HTML, CSS and JavaScript — no framework, no build step — hosted on
+            <strong>Cloudflare Pages</strong>. Tournament data lives in a single
+            <code>data.js</code> file. A future iteration can add a Cloudflare Pages
+            Function to receive submissions and a live leaderboard.
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <div id="site-footer"></div>
   </body>
 </html>
